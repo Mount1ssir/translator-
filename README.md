@@ -6,6 +6,15 @@ An Android app for translating typed, copied, or shared text between English, Fr
 
 On your phone, open the APK and allow installation from your browser or file manager if Android prompts you. This is a test build for Android 6 or later.
 
+## Get the source
+
+Try the prebuilt APK above to use the dictionary, or build from source to work on the Android app.
+
+```sh
+git clone https://github.com/Mount1ssir/translator-.git
+cd translator-
+```
+
 ## Build the debug APK
 
 Use JDK 17 or later and Android SDK 36. Set `ANDROID_HOME` to the SDK path or open the project in Android Studio. The first Gradle build needs internet access.
